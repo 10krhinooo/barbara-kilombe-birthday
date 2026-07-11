@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Barbara Kilombe!</title>
+<meta name="description" content="A birthday celebration page for Barbara Kilombe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --magenta: #e5136f;
+    --magenta-deep: #b80e58;
+    --marigold: #ffb627;
+    --violet: #3d155f;
+    --violet-deep: #260b3d;
+    --turquoise: #12c7b4;
+    --cream: #fff6ea;
+    --focus-ring: #ffe45e;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    color: var(--cream);
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255, 182, 39, 0.18), transparent 40%),
+      radial-gradient(circle at 85% 10%, rgba(18, 199, 180, 0.18), transparent 35%),
+      radial-gradient(circle at 50% 90%, rgba(229, 19, 111, 0.2), transparent 45%),
+      linear-gradient(180deg, var(--violet-deep), var(--violet) 45%, var(--violet-deep));
+    background-attachment: fixed;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Baloo 2', cursive;
+    margin: 0;
+  }
+
+  a, button {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 clamp(16px, 5vw, 32px);
+  }
+
+  /* ---------- Hero ---------- */
+
+  .hero {
+    position: relative;
+    padding: clamp(48px, 10vh, 96px) 0 clamp(32px, 8vh, 64px);
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .balloon {
+    position: absolute;
+    width: 46px;
+    height: 58px;
+    border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%;
+    opacity: 0.85;
+    animation: float 7s ease-in-out infinite;
+    z-index: 0;
+  }
+
+  .balloon::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -22px;
+    width: 2px;
+    height: 24px;
+    background: rgba(255, 246, 234, 0.5);
+    transform: translateX(-50%);
+  }
+
+  .balloon.b1 { left: 6%; top: 18%; background: var(--magenta); animation-delay: 0s; }
+  .balloon.b2 { left: 82%; top: 8%; background: var(--turquoise); animation-delay: 1.2s; width: 40px; height: 50px; }
+  .balloon.b3 { left: 88%; top: 55%; background: var(--marigold); animation-delay: 0.6s; }
+  .balloon.b4 { left: 4%; top: 60%; background: var(--turquoise); animation-delay: 2s; width: 36px; height: 46px; }
+  .balloon.b5 { left: 46%; top: 4%; background: var(--marigold); animation-delay: 1.8s; width: 34px; height: 44px; }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-22px) rotate(3deg); }
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: var(--marigold);
+    background: rgba(255, 182, 39, 0.12);
+    border: 1px solid rgba(255, 182, 39, 0.4);
+    padding: 6px 16px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero h1 {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(2.4rem, 8vw, 4.2rem);
+    line-height: 1.05;
+    color: var(--cream);
+    text-shadow: 0 4px 0 rgba(0,0,0,0.15);
+  }
+
+  .hero h1 span {
+    color: var(--marigold);
+    display: block;
+  }
+
+  .hero p {
+    position: relative;
+    z-index: 1;
+    max-width: 46ch;
+    margin: 18px auto 0;
+    font-size: clamp(1.05rem, 2.6vw, 1.25rem);
+    font-weight: 600;
+    color: rgba(255, 246, 234, 0.88);
+  }
+
+  /* ---------- Sections ---------- */
+
+  section {
+    padding: clamp(40px, 8vh, 72px) 0;
+  }
+
+  .section-heading {
+    text-align: center;
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    color: var(--marigold);
+    margin-bottom: 10px;
+  }
+
+  .section-sub {
+    text-align: center;
+    font-weight: 600;
+    color: rgba(255, 246, 234, 0.8);
+    max-width: 50ch;
+    margin: 0 auto 40px;
+  }
+
+  /* ---------- Cake / candles ---------- */
+
+  .cake-card {
+    background: rgba(255, 246, 234, 0.06);
+    border: 1px solid rgba(255, 246, 234, 0.14);
+    border-radius: 28px;
+    padding: clamp(24px, 6vw, 48px) clamp(16px, 5vw, 32px) clamp(32px, 6vw, 48px);
+    text-align: center;
+  }
+
+  .cake-scene {
+    position: relative;
+    width: min(88vw, 380px);
+    margin: 0 auto;
+  }
+
+  .candles {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: clamp(8px, 3vw, 18px);
+    position: relative;
+    z-index: 3;
+    margin-bottom: -4px;
+  }
+
+  .candle {
+    appearance: none;
+    background: none;
+    border: none;
+    padding: 8px 6px 0;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+
+  .candle .stick {
+    width: 8px;
+    height: clamp(30px, 8vw, 42px);
+    background: repeating-linear-gradient(180deg, var(--turquoise) 0 6px, var(--cream) 6px 12px);
+    border-radius: 3px;
+    display: block;
+  }
+
+  .candle .flame {
+    width: 12px;
+    height: 18px;
+    margin-bottom: 2px;
+    background: radial-gradient(circle at 50% 30%, #fff6c9, var(--marigold) 55%, var(--magenta) 100%);
+    border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+    transform-origin: bottom center;
+    animation: flicker 1.6s ease-in-out infinite;
+    transition: opacity 0.25s ease, transform 0.3s ease;
+  }
+
+  @keyframes flicker {
+    0%, 100% { transform: scale(1) rotate(-2deg); }
+    50% { transform: scale(1.08) rotate(2deg); }
+  }
+
+  .candle.out .flame {
+    opacity: 0;
+    transform: scale(0.2) translateY(6px);
+  }
+
+  .candle .smoke {
+    position: absolute;
+    top: -4px;
+    width: 6px;
+    height: 6px;
+    background: rgba(255, 246, 234, 0.6);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .candle.out .smoke {
+    animation: smoke-rise 1s ease-out forwards;
+  }
+
+  @keyframes smoke-rise {
+    0% { opacity: 0.7; transform: translateY(0) scale(1); }
+    100% { opacity: 0; transform: translateY(-26px) scale(2.2); }
+  }
+
+  .frosting {
+    height: clamp(22px, 5vw, 30px);
+    background: var(--cream);
+    border-radius: 40% 40% 8% 8% / 80% 80% 8% 8%;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 3px 0 rgba(0,0,0,0.06) inset;
+  }
+
+  .tier-top {
+    height: clamp(58px, 14vw, 78px);
+    background: repeating-linear-gradient(90deg, var(--magenta) 0 22px, var(--magenta-deep) 22px 44px);
+    border-radius: 10px 10px 0 0;
+    margin: 0 8%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .tier-bottom {
+    height: clamp(50px, 12vw, 66px);
+    background: repeating-linear-gradient(90deg, var(--turquoise) 0 26px, #0ea99a 26px 52px);
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .plate {
+    height: 14px;
+    width: 104%;
+    margin-left: -2%;
+    background: rgba(255, 246, 234, 0.9);
+    border-radius: 50%;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+  }
+
+  .wish-controls {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .hint {
+    font-weight: 700;
+    color: rgba(255, 246, 234, 0.75);
+    min-height: 1.4em;
+  }
+
+  .wish-message {
+    font-family: 'Baloo 2', cursive;
+    font-size: clamp(1.3rem, 4vw, 1.7rem);
+    color: var(--marigold);
+    max-width: 32ch;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .wish-message.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .relight-btn {
+    background: var(--turquoise);
+    color: var(--violet-deep);
+    border: none;
+    font-weight: 800;
+    font-size: 0.95rem;
+    padding: 10px 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(6px);
+    transition: opacity 0.4s ease, transform 0.4s ease, background 0.2s ease;
+  }
+
+  .relight-btn.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .relight-btn:hover {
+    background: var(--marigold);
+  }
+
+  /* ---------- Message section ---------- */
+
+  .message-card {
+    background: var(--cream);
+    color: #3a1a4d;
+    border-radius: 24px;
+    padding: clamp(28px, 6vw, 44px);
+    max-width: 620px;
+    margin: 0 auto;
+    transform: rotate(-1.2deg);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+    position: relative;
+  }
+
+  .message-card::before {
+    content: "\1F389";
+    position: absolute;
+    top: -22px;
+    left: 28px;
+    font-size: 2.2rem;
+    transform: rotate(10deg);
+  }
+
+  .message-card h2 {
+    color: var(--magenta-deep);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    margin-bottom: 14px;
+  }
+
+  .message-card p {
+    line-height: 1.7;
+    font-size: clamp(1rem, 2.4vw, 1.1rem);
+    font-weight: 600;
+    margin: 0 0 14px;
+  }
+
+  .message-card p:last-child {
+    margin-bottom: 0;
+    font-weight: 800;
+    color: var(--magenta-deep);
+  }
+
+  /* ---------- Footer ---------- */
+
+  footer {
+    text-align: center;
+    padding: 32px 0 48px;
+    color: rgba(255, 246, 234, 0.6);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .confetti-divider {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .confetti-divider span {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+
+  .confetti-divider span:nth-child(1) { background: var(--magenta); transform: rotate(10deg); }
+  .confetti-divider span:nth-child(2) { background: var(--marigold); transform: rotate(-12deg); }
+  .confetti-divider span:nth-child(3) { background: var(--turquoise); transform: rotate(20deg); }
+  .confetti-divider span:nth-child(4) { background: var(--magenta); transform: rotate(-6deg); }
+
+  /* ---------- Confetti burst ---------- */
+
+  .confetti-burst {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 50;
+    overflow: hidden;
+  }
+
+  .confetti-piece {
+    position: absolute;
+    top: -12px;
+    width: 10px;
+    height: 16px;
+    opacity: 0.95;
+    animation-name: confetti-fall;
+    animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+    animation-fill-mode: forwards;
+  }
+
+  @keyframes confetti-fall {
+    0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+    100% { transform: translate(var(--drift, 40px), 105vh) rotate(540deg); opacity: 0.9; }
+  }
+
+  /* ---------- Reduced motion ---------- */
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+
+    .balloon,
+    .candle .flame,
+    .wish-message,
+    .relight-btn {
+      animation: none !important;
+      transition: none !important;
+    }
+
+    .candle.out .smoke {
+      animation: none !important;
+      opacity: 0 !important;
+    }
+
+    .confetti-piece {
+      animation: none !important;
+    }
+  }
+
+  /* ---------- Small screens ---------- */
+
+  @media (max-width: 420px) {
+    .balloon { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="balloon b1" aria-hidden="true"></div>
+  <div class="balloon b2" aria-hidden="true"></div>
+  <div class="balloon b3" aria-hidden="true"></div>
+  <div class="balloon b4" aria-hidden="true"></div>
+  <div class="balloon b5" aria-hidden="true"></div>
+  <div class="container">
+    <span class="eyebrow">A day just for you</span>
+    <h1>Happy Birthday<span>Barbara Kilombe!</span></h1>
+    <p>Today the confetti falls just for you. Grab a party hat, the celebration starts right here.</p>
+  </div>
+</header>
+
+<main>
+  <section id="wish" aria-labelledby="wish-heading">
+    <div class="container">
+      <h2 class="section-heading" id="wish-heading">Make a Wish</h2>
+      <p class="section-sub">Blow out all five candles to make your wish come true.</p>
+
+      <div class="cake-card">
+        <div class="cake-scene">
+          <div class="candles" id="candles">
+            <button type="button" class="candle" data-index="0" aria-label="Blow out candle 1">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="smoke" aria-hidden="true"></span>
+              <span class="stick" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="candle" data-index="1" aria-label="Blow out candle 2">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="smoke" aria-hidden="true"></span>
+              <span class="stick" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="candle" data-index="2" aria-label="Blow out candle 3">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="smoke" aria-hidden="true"></span>
+              <span class="stick" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="candle" data-index="3" aria-label="Blow out candle 4">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="smoke" aria-hidden="true"></span>
+              <span class="stick" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="candle" data-index="4" aria-label="Blow out candle 5">
+              <span class="flame" aria-hidden="true"></span>
+              <span class="smoke" aria-hidden="true"></span>
+              <span class="stick" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="frosting" aria-hidden="true"></div>
+          <div class="tier-top" aria-hidden="true"></div>
+          <div class="tier-bottom" aria-hidden="true"></div>
+          <div class="plate" aria-hidden="true"></div>
+        </div>
+
+        <div class="wish-controls">
+          <p class="hint" id="hint" aria-live="polite">5 candles left to blow out.</p>
+          <p class="wish-message" id="wishMessage" aria-live="polite">Wish made! May this year bring you joy, laughter, and every good thing you deserve.</p>
+          <button type="button" class="relight-btn" id="relightBtn">Relight the candles</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="message" aria-labelledby="message-heading">
+    <div class="container">
+      <article class="message-card">
+        <h2 id="message-heading">For Barbara, With Love</h2>
+        <p>Barbara, another year has arrived, and with it another reason to celebrate the person you are. Thank you for the warmth you bring into every room, the laughter you share so freely, and the kindness that never seems to run out.</p>
+        <p>Today is your day, so let it be full of cake, good company, and everything that makes you smile.</p>
+        <p>Happy birthday. We hope this year treats you exactly as wonderfully as you treat everyone around you.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="confetti-divider" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <p>Made with love for Barbara's birthday.</p>
+</footer>
+
+<div class="confetti-burst" id="confettiBurst" aria-hidden="true"></div>
+
+<script>
+(function () {
+  var candles = Array.prototype.slice.call(document.querySelectorAll('.candle'));
+  var hint = document.getElementById('hint');
+  var wishMessage = document.getElementById('wishMessage');
+  var relightBtn = document.getElementById('relightBtn');
+  var confettiBurst = document.getElementById('confettiBurst');
+  var remaining = candles.length;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var confettiColors = ['#e5136f', '#ffb627', '#12c7b4', '#fff6ea'];
+
+  function updateHint() {
+    if (remaining === 0) return;
+    hint.textContent = remaining + (remaining === 1 ? ' candle left to blow out.' : ' candles left to blow out.');
+  }
+
+  function blowOut(candle) {
+    if (candle.classList.contains('out')) return;
+    candle.classList.add('out');
+    candle.setAttribute('aria-label', candle.getAttribute('aria-label').replace('Blow out', 'Blown out'));
+    remaining -= 1;
+    updateHint();
+
+    if (remaining === 0) {
+      hint.textContent = '';
+      wishMessage.classList.add('revealed');
+      relightBtn.classList.add('visible');
+      launchConfetti();
+    }
+  }
+
+  function launchConfetti() {
+    if (reduceMotion) return;
+    var pieceCount = 90;
+    for (var i = 0; i < pieceCount; i++) {
+      var piece = document.createElement('span');
+      piece.className = 'confetti-piece';
+      piece.style.left = Math.random() * 100 + 'vw';
+      piece.style.background = confettiColors[i % confettiColors.length];
+      piece.style.setProperty('--drift', (Math.random() * 160 - 80) + 'px');
+      piece.style.animationDuration = (2.2 + Math.random() * 1.6) + 's';
+      piece.style.animationDelay = (Math.random() * 0.4) + 's';
+      piece.style.borderRadius = (Math.random() > 0.5) ? '50%' : '2px';
+      confettiBurst.appendChild(piece);
+      (function (el) {
+        el.addEventListener('animationend', function () {
+          el.remove();
+        });
+      })(piece);
+    }
+  }
+
+  function relight() {
+    candles.forEach(function (candle) {
+      candle.classList.remove('out');
+      var label = candle.getAttribute('aria-label').replace('Blown out', 'Blow out');
+      candle.setAttribute('aria-label', label);
+    });
+    remaining = candles.length;
+    updateHint();
+    wishMessage.classList.remove('revealed');
+    relightBtn.classList.remove('visible');
+  }
+
+  candles.forEach(function (candle) {
+    candle.addEventListener('click', function () {
+      blowOut(candle);
+    });
+  });
+
+  relightBtn.addEventListener('click', relight);
+
+  updateHint();
+})();
+</script>
+
+</body>
+</html>
